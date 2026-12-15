@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyMate — Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>📚 StudyMate</h1>
+    <p class="tagline">Plan your study, focus with Pomodoro, track your progress.</p>
+    <button id="themeToggle" class="theme-toggle" type="button">🌙 Dark Mode</button>
+  </header>
+
+  <main class="container">
+    <!-- Stats -->
+    <section class="card stats-card">
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-number" id="totalTasks">0</span>
+          <span class="stat-label">Total Tasks</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="completedTasks">0</span>
+          <span class="stat-label">Completed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="progressText">0%</span>
+          <span class="stat-label">Progress</span>
+        </div>
+      </div>
+      <div class="progress-track">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+    </section>
+
+    <!-- Add task -->
+    <section class="card">
+      <h2>➕ Add Study Task</h2>
+      <form id="taskForm" class="task-form">
+        <input type="text" id="taskTitle" placeholder="Task title (e.g. Revise Chapter 5)" required>
+        <input type="text" id="taskSubject" placeholder="Subject (e.g. Discrete Mathematics)">
+        <select id="taskPriority">
+          <option value="High">High Priority</option>
+          <option value="Medium" selected>Medium Priority</option>
+          <option value="Low">Low Priority</option>
+        </select>
+        <input type="date" id="taskDeadline">
+        <button type="submit" class="add-btn">Add Task</button>
+      </form>
+    </section>
+
+    <!-- Task list -->
+    <section class="card">
+      <h2>📋 My Study Tasks</h2>
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="pending">Pending</button>
+        <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <div id="taskList" class="task-list"></div>
+    </section>
+
+    <!-- Pomodoro -->
+    <section class="card pomodoro-card">
+      <h2>🍅 Pomodoro Timer</h2>
+      <p class="session-label" id="sessionLabel">Focus Session</p>
+      <div class="timer-display" id="timerDisplay">25:00</div>
+      <div class="timer-buttons">
+        <button type="button" id="startPauseBtn" class="timer-btn">▶️ Start</button>
+        <button type="button" id="resetBtn" class="timer-btn secondary">🔄 Reset</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">Made by Abu Sufian</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
