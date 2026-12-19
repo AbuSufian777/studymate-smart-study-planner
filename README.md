@@ -31,6 +31,6 @@ README.md
 
 ## 👤 Author
 
-**Abu Sufian** — CSE Student, United International University
+**Abu Sufian** — CSE Student | Open Learner
 
 LinkedIn: https://www.linkedin.com/in/abu-sufian-cse/ · GitHub: https://github.com/AbuSufian777
