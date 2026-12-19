@@ -5,7 +5,7 @@ const TASKS_KEY = "studymate_tasks";
 const THEME_KEY = "studymate_theme";
 
 let tasks = loadTasks();
-let currentFilter = "all";
+let currentFilter = "all";  function escapeHtml(text) {   const div = document.createElement("div");   div.textContent = text;   return div.innerHTML; }
 
 // ---------- Storage ----------
 
@@ -132,7 +132,7 @@ function renderTasks() {
 
     const deadlineText = task.deadline
       ? ' · 📅 <span class="' + (isOverdue(task) ? "overdue" : "") + '">' +
-        task.deadline + (isOverdue(task) ? " (Overdue)" : "") + "</span>"
+        escapeHtml(task.deadline) + (isOverdue(task) ? " (Overdue)" : "") + "</span>"
       : "";
 
     item.innerHTML =
@@ -141,8 +141,8 @@ function renderTasks() {
         '<div class="task-title"></div>' +
         '<div class="task-meta">📖 ' + escapeHtml(task.subject) + deadlineText + "</div>" +
       "</div>" +
-      '<span class="priority-badge priority-' + task.priority.toLowerCase() + '">' +
-        task.priority + "</span>" +
+      '<span class="priority-badge priority-' + escapeHtml(task.priority.toLowerCase()) + '">' +
+        escapeHtml(task.priority) + "</span>" +
       '<button type="button" class="delete-btn" title="Delete task">🗑️</button>';
 
     item.querySelector(".task-title").textContent = task.title;
