@@ -1,5 +1,7 @@
 # 📚 StudyMate — Smart Study Planner
 
+
+**▶ Live demo:** https://abusufian777.github.io/studymate-smart-study-planner/
 A smart study planner web app for students. Organise study tasks by subject, run focused Pomodoro sessions, and track your progress — all in the browser, no sign-up needed.
 
 ## ✨ Features
